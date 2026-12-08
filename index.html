@@ -156,8 +156,6 @@ if (window.pixelId) {
 </script>
 <!-- Meta Pixel Code -->
 <script>
-var PIXEL_ID='';
-if(/^\d+$/.test(PIXEL_ID)){
 !function(f,b,e,v,n,t,s)
 {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
@@ -166,10 +164,12 @@ n.queue=[];t=b.createElement(e);t.async=!0;
 t.src=v;s=b.getElementsByTagName(e)[0];
 s.parentNode.insertBefore(t,s)}(window, document,'script',
 'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', PIXEL_ID);
+fbq('init', '4692832671044909');
 fbq('track', 'PageView');
-}
 </script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=4692832671044909&ev=PageView&noscript=1"
+/></noscript>
 <!-- End Meta Pixel Code -->
 <script>
 function redirectWithParams(destination) {
@@ -373,7 +373,7 @@ window.redirectWithParams = redirectWithParams;
 <script>
 (function(){
 /* === CHECKOUTS: cole aqui os links da Lastlink === */
-var CHECKOUT={completo:"",basico:""};
+var CHECKOUT={completo:"https://lastlink.com/p/C33A50D1D/checkout-payment/",basico:"https://lastlink.com/p/C555A2A63/checkout-payment/"};
 var VALOR={completo:37,basico:19.9};
 var G=[["⚡", "Analgesia com TENS", "Dor aguda e crônica", [[1, "TENS convencional x acupuntura x burst"], [2, "Lombalgia aguda"], [3, "Cervicalgia"], [4, "Dor no ombro"], [5, "Gonalgia (dor no joelho)"]]], ["💪", "Fortalecimento com FES e Russa", "Ativação e ganho de força", [[6, "Corrente russa: parâmetros"], [7, "FES: parâmetros e ciclos"], [8, "Quadríceps pós-LCA"], [9, "Pós-AVC: membro superior"], [10, "Pós-AVC: dorsiflexão"]]], ["🔊", "Ultrassom Terapêutico", "Contínuo x pulsado", [[11, "Ultrassom contínuo x pulsado"], [12, "1 MHz x 3 MHz: qual escolher"], [13, "Tendinopatia patelar"], [14, "Epicondilite lateral"], [15, "Fascite plantar"]]], ["🔴", "Laser e LED", "Fotobiomodulação na prática", [[16, "Dose em J/cm²: como calcular"], [17, "Laser vermelho x infravermelho"], [18, "Cicatrização de feridas"], [19, "Tendinites"], [20, "Pontos-gatilho"]]], ["🛡️", "Segurança e Contraindicações", "O que nunca fazer", [[21, "Contraindicações absolutas"], [22, "Marca-passo e implantes metálicos"], [23, "Gestantes: o que evitar"], [24, "Sensibilidade e testes antes de ligar"], [25, "Queimadura elétrica: como evitar"]]]];
 var K=[["⚡", "Analgesia com TENS (20 mapas) — Dor aguda e crônica", ["TENS convencional x acupuntura x burst", "Lombalgia aguda", "Cervicalgia", "Dor no ombro", "Gonalgia (dor no joelho)", "Dor pós-operatória", "Posição dos eletrodos por região"], 1], ["💪", "Fortalecimento com FES e Russa (20 mapas) — Ativação e ganho de força", ["Corrente russa: parâmetros", "FES: parâmetros e ciclos", "Quadríceps pós-LCA", "Pós-AVC: membro superior", "Pós-AVC: dorsiflexão", "Assoalho pélvico", "Fadiga muscular: como evitar"], 1], ["🔊", "Ultrassom Terapêutico (20 mapas) — Contínuo x pulsado", ["Ultrassom contínuo x pulsado", "1 MHz x 3 MHz: qual escolher", "Tendinopatia patelar", "Epicondilite lateral", "Fascite plantar", "Bursite do ombro", "Fonoforese: como fazer"], 1], ["🔴", "Laser e LED (20 mapas) — Fotobiomodulação na prática", ["Dose em J/cm²: como calcular", "Laser vermelho x infravermelho", "Cicatrização de feridas", "Tendinites", "Pontos-gatilho", "LED em edema", "Cuidados com olhos e tatuagens"], 1], ["🛡️", "Segurança e Contraindicações (20 mapas) — O que nunca fazer", ["Contraindicações absolutas", "Marca-passo e implantes metálicos", "Gestantes: o que evitar", "Sensibilidade e testes antes de ligar", "Queimadura elétrica: como evitar", "Interferencial: parâmetros", "Ondas curtas: quando usar"], 1]];
